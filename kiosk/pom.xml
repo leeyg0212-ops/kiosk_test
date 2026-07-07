@@ -70,16 +70,6 @@
 			<artifactId>spring-boot-starter-test</artifactId>
 			<scope>test</scope>
 		</dependency>
-		<dependency>
-			<groupId>com.my</groupId>
-			<artifactId>securitylogin</artifactId>
-			<version>0.0.1-SNAPSHOT</version>
-		</dependency>
-		<dependency>
-			<groupId>org.owasp.webgoat</groupId>
-			<artifactId>webgoat</artifactId>
-			<version>2025.3</version>
-		</dependency>
 	</dependencies>
 
 	<build>
