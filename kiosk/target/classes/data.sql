@@ -41,3 +41,43 @@ INSERT INTO employees (
     'HEAD_ADMIN',
     'ACTIVE'
 );
+
+INSERT INTO employees (
+    store_id,
+    login_id,
+    password,
+    name,
+    role,
+    status
+) VALUES (
+    2,
+    'gangnamadmin',
+    '1234',
+    '강남점관리자',
+    'STORE_ADMIN',
+    'ACTIVE'
+);
+
+INSERT INTO categories (
+    category_name,
+    display_order
+) VALUES (
+    '아이스크림',
+    1
+);
+
+INSERT INTO categories (
+    category_name,
+    display_order
+) VALUES (
+    '케이크',
+    2
+);
+
+INSERT INTO categories (
+    category_name,
+    display_order
+) VALUES (
+    '음료',
+    3
+);

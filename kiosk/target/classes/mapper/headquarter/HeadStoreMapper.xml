@@ -3,10 +3,10 @@
         PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
         "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
 
-<mapper namespace="com.example.demo.headquarter.mapper.HeadStoreMapper">
+<mapper namespace="com.kiosk.headquarter.mapper.HeadStoreMapper">
 
     <select id="findAllStores"
-            resultType="com.example.demo.headquarter.dto.store.HeadStoreResponse">
+            resultType="com.kiosk.headquarter.dto.store.HeadStoreResponse">
         SELECT
             store_id AS storeId,
             store_name AS storeName,
@@ -19,7 +19,7 @@
     </select>
 
     <select id="findStoreById"
-            resultType="com.example.demo.headquarter.dto.store.HeadStoreResponse">
+            resultType="com.kiosk.headquarter.dto.store.HeadStoreResponse">
         SELECT
             store_id AS storeId,
             store_name AS storeName,
@@ -32,7 +32,7 @@
     </select>
 
     <update id="updateStore"
-            parameterType="com.example.demo.headquarter.dto.store.HeadStoreUpdateRequest">
+            parameterType="com.kiosk.headquarter.dto.store.HeadStoreUpdateRequest">
         UPDATE stores
         SET
             store_name = #{storeName},
